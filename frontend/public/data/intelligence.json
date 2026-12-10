@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T19:01:56.272935+00:00",
+  "generated_at": "2026-12-10T20:57:53.800043+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 3
+    "changes": 5
   },
   "changes": [
     {
@@ -15,14 +15,26 @@
     },
     {
       "agent": "atlas",
-      "entity": "Politecnico di Milano Materials",
-      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
+      "entity": "KU Leuven Nanoscience",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58449463/diploma_omschrijving",
+      "message": "La página oficial cambió desde la última revisión."
+    },
+    {
+      "agent": "atlas",
+      "entity": "UPC Semiconductor Engineering",
+      "url": "https://www.upc.edu/en/masters/semiconductor-engineering-and-microelectronic-design",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
       "agent": "nova",
       "entity": "ICMAB Nanopto",
       "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
+      "message": "La página oficial cambió desde la última revisión."
+    },
+    {
+      "agent": "nova",
+      "entity": "IMB-CNM Research Groups",
+      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -361,7 +373,7 @@
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "eb1dc1df6f66d9870cfdd2759af0e4eb75b5244bf97b602d0444382e2aecaec3"
+      "content_hash": "8aedc58df396433eee45460b6d6bda0f84aec11eed69f45cd6077a0772a7e831"
     },
     {
       "agent": "atlas",
@@ -390,7 +402,7 @@
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "eb1dc1df6f66d9870cfdd2759af0e4eb75b5244bf97b602d0444382e2aecaec3"
+      "content_hash": "8aedc58df396433eee45460b6d6bda0f84aec11eed69f45cd6077a0772a7e831"
     },
     {
       "agent": "atlas",
@@ -419,7 +431,7 @@
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "5b969b31a9e5c85acf1a4d42afcb90d94e380552bb4e8006261c16e7346d0cae"
+      "content_hash": "105818a4c5dc53ee006f8a69669e0ec03a02d4fcd1a9e92cdbdba2ca4353a4e1"
     },
     {
       "agent": "nova",
@@ -625,7 +637,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "94e50d38dc09ca8624c4950120c478729b475760d02297aaf79e00257b29557b"
+      "content_hash": "aa1423dac3f12a06f71fed161d9c90436bea8b3fd0d23823f6f0529a1773844b"
     },
     {
       "agent": "nova",
@@ -648,7 +660,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "341fe0085eb603a6e945f89ee4d5e0bc4c84913dc859e67d4d7c74a316acd875"
+      "content_hash": "3f31c9da9f686e8ed446c80ba360cee8426120bc9f5983eec85fe0b04ec3cbb7"
     },
     {
       "agent": "nova",
@@ -667,7 +679,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "1f0837ef2f01ee71d641a4272deb9a54ae991ece2e6e826e45fdb214f4d6a897"
+      "content_hash": "52017be3fdc01aa2c926911dc04d4bac6523754ce6b64d02928b58b5b8b756d5"
     },
     {
       "agent": "nova",
@@ -691,7 +703,7 @@
           "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "be9901c6c2b820254398cf4e9e376cfe1318b4e81363cf0d0999e58acf66cf49"
+      "content_hash": "8d9f2d9a21b3313c0d08b76fb18833ab1b9106d7418012fd2a0b187bda8987e9"
     }
   ],
   "sources": [
@@ -729,7 +741,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "f3b549ae6aafe99720475ab4ac2e10a11863b75b23ed2e657649b291a95bfabc"
+      "content_hash": "f3cc7346f5fc3e4248d5e8ac57a875e2ab9bb5e9d2a4ccd4969d84a830e690ec"
     },
     {
       "agent": "atlas",
@@ -764,7 +776,7 @@
           "Engineering Science website Discover all the programmes of the faculty More on our campus in Leuven Contact Questions about the programme? You can ask about which classes you will take, the subjects you will study, the campus where you will be spending your time and much more. Questions"
         ]
       },
-      "content_hash": "8e2eb6579320d349a8ae91ca534cc7fb3e648843e98b4e2ffa677fb1ff994308"
+      "content_hash": "565b700df47dc1a11b5e4181769cf6158cd31eb0271deefc968a3ca9f28e8980"
     },
     {
       "agent": "atlas",
@@ -829,12 +841,12 @@
           "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
         ],
         "people_contact": [
-          "by the UPC are capacity for innovation and entrepreneurship, sustainability and social commitment, teamwork, proper use of information resources, knowledge of a foreign language (preferably English) and gender perspective. Quality accreditation Check the degree’s main quality indica",
+          "competencies at the UPC are entrepreneurship and innovation, sustainability and social engagement, teamwork, effective use of information resources, knowledge of a foreign language (preferably English) and the gender perspective. Quality accreditation Check the degree’s main quality",
           "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "348def0ec0321d77745cad055e400c56957a023641f042a255010a9299235d16"
+      "content_hash": "729b8e45c327879ca9eaaa919441d3e5bcad89a2a28993da62debb710b2a508c"
     },
     {
       "agent": "nova",
@@ -896,7 +908,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "c1afe0fc54b8d06192740fa12a355f5e27230ec91c6ca313fe379d277e63c4ec"
+      "content_hash": "5593c01dc83bae774f670273daee130d98d5c6d14cb48a2382eff771f592b115"
     },
     {
       "agent": "nova",
@@ -916,7 +928,7 @@
           "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "a11a875a4e1f24397eb085a51f0c314d5d8d0ed6ca87dc093591cd3aa3ae38d0"
+      "content_hash": "000ba7eb8908a3c9bf6053144b300dffa1cb5c558d3aeddbf42d2c21c2e8f988"
     }
   ]
 }
