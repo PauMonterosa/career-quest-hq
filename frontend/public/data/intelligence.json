@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T20:49:21.788890+00:00",
+  "generated_at": "2026-12-13T19:59:53.256361+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 2
+    "changes": 3
   },
   "changes": [
     {
@@ -17,6 +17,12 @@
       "agent": "nova",
       "entity": "ICMAB Nanopto",
       "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
+      "message": "La página oficial cambió desde la última revisión."
+    },
+    {
+      "agent": "nova",
+      "entity": "IMB-CNM Research Groups",
+      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -619,7 +625,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "54adcf76f33f1783efe3a4f22a412de89055ab661b0da94e24a44681b9f59ec0"
+      "content_hash": "7f5c0d3f7d936a8d1d6b7f51ec788e174f76efa8bcf25be58d0c1a52d8ddfca3"
     },
     {
       "agent": "nova",
@@ -642,7 +648,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "7f8745c948baf86ccc34bf33f64275ebd3989d0df4677016a96285cde43a0272"
+      "content_hash": "bb0b1ad6ff14cf23f7e4aff26895e344906cad1b38faed210520d1133d1e1ffe"
     },
     {
       "agent": "nova",
@@ -661,7 +667,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "6a914b7991ad04cdc2a41440eb3b2fdb52edf669501cbb6181bc07d6615ec99e"
+      "content_hash": "9a704b241a6700850da275f626abda3d6d56e7813006f3e64b99d13e6503288c"
     },
     {
       "agent": "nova",
@@ -685,7 +691,7 @@
           "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "8d9f2d9a21b3313c0d08b76fb18833ab1b9106d7418012fd2a0b187bda8987e9"
+      "content_hash": "e7390472f11959b2e86d8894a7b299e4aae678b06b88ea01fdeb1b2b5ed75980"
     }
   ],
   "sources": [
@@ -709,7 +715,7 @@
         ],
         "fees_funding": [
           "der au contenu menu mobile The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
-          "Spain More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
+          "national More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
           "me) indicative dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023"
         ],
         "research": [
@@ -723,7 +729,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "1fcbda56bad96dae9c88ab28ccf0f7c3696add520d968a021908ddcc709307a0"
+      "content_hash": "d501fa70f3a2fd267b16b717a105607e26f232d60faa2673dc68a98e80142bfd"
     },
     {
       "agent": "atlas",
@@ -890,7 +896,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "2c288a79ed61021e26aca3ae1d92ac5754e8b84304b02b36c9fce38aa38a5f05"
+      "content_hash": "da1a187d7c4480d76b80aea07ab610069ba94b134cb802f8bd1a61a8003c43cf"
     },
     {
       "agent": "nova",
@@ -910,7 +916,7 @@
           "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "000ba7eb8908a3c9bf6053144b300dffa1cb5c558d3aeddbf42d2c21c2e8f988"
+      "content_hash": "50defd6653e0621d9f783198b23d4f03add8fc84ee52c73deed9aec254d0f4ab"
     }
   ]
 }
