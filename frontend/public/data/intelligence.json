@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:59:53.256361+00:00",
+  "generated_at": "2026-12-14T22:48:57.097618+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
@@ -14,15 +14,15 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "nova",
-      "entity": "ICMAB Nanopto",
-      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
+      "agent": "atlas",
+      "entity": "KU Leuven Nanoscience",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58449463/diploma_omschrijving",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
       "agent": "nova",
-      "entity": "IMB-CNM Research Groups",
-      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
+      "entity": "ICMAB Nanopto",
+      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -625,7 +625,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "7f5c0d3f7d936a8d1d6b7f51ec788e174f76efa8bcf25be58d0c1a52d8ddfca3"
+      "content_hash": "0174afe8ed6956360e3b4b3b84c1a5b34f7a0e97443c2c2c8004dd3e538fd4c1"
     },
     {
       "agent": "nova",
@@ -648,7 +648,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "bb0b1ad6ff14cf23f7e4aff26895e344906cad1b38faed210520d1133d1e1ffe"
+      "content_hash": "9a44a7ce72fa584375833a18c943fbb885fc727f89f8308ac3aba48bde882208"
     },
     {
       "agent": "nova",
@@ -667,7 +667,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "9a704b241a6700850da275f626abda3d6d56e7813006f3e64b99d13e6503288c"
+      "content_hash": "4db06e65676f5c6d911831a6ff5ece705d1ab00498223f0e9f853af7e04fb062"
     },
     {
       "agent": "nova",
@@ -729,7 +729,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "d501fa70f3a2fd267b16b717a105607e26f232d60faa2673dc68a98e80142bfd"
+      "content_hash": "725604c222b0853cd643e5cdf6704e7aaf139435556045da6e3c311786a7d121"
     },
     {
       "agent": "atlas",
@@ -741,7 +741,7 @@
       "signals": {
         "deadlines": [
           "t admission requirements For the most recent – ​​​​​​and only official information – on application deadlines , check the application window for this programme. Apply as non-Flemish degree holder Flemish degree holder Students who obtained a prior degree at an institution of the Flemish",
-          "e events held by KU Leuven, our study programmes, admission requirements, tuition fees, application deadlines, research and more. Keep me informed PDF/print Disclaimer Cookie Settings Privacy Policy Jobs Follow KU Leuven on KU Leuven New degree programmes for 2027 - 2028 Lifelong learnin",
+          "e events held by KU Leuven, our study programmes, admission requirements, tuition fees, application deadlines, research and more. Keep me informed × Webinar Days Discover this programme and other programmes during the Webinar Days, from 28 January to 12 February . More info PDF/print Dis",
           "ts For the most recent – ​​​​​​and only official information – on application deadlines , check the application window for this programme. Apply as non-Flemish degree holder Flemish degree holder Students who obtained a prior degree at an institution of the Flemish Community may be eligible for di"
         ],
         "admission": [
@@ -764,7 +764,7 @@
           "Engineering Science website Discover all the programmes of the faculty More on our campus in Leuven Contact Questions about the programme? You can ask about which classes you will take, the subjects you will study, the campus where you will be spending your time and much more. Questions"
         ]
       },
-      "content_hash": "565b700df47dc1a11b5e4181769cf6158cd31eb0271deefc968a3ca9f28e8980"
+      "content_hash": "ae29d994b5f35af52fb29be4f2f267d9c4f989a1667f87bd3a19af06d4ee9fba"
     },
     {
       "agent": "atlas",
@@ -896,7 +896,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "da1a187d7c4480d76b80aea07ab610069ba94b134cb802f8bd1a61a8003c43cf"
+      "content_hash": "917e7284ca2ca1bf5befe1de746f0bef12c127c7f0bbeb9cba58f1e203e18e9c"
     },
     {
       "agent": "nova",
