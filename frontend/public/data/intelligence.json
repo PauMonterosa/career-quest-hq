@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T01:17:56.519173+00:00",
+  "generated_at": "2026-12-16T16:02:13.943445+00:00",
   "summary": {
     "targets": 8,
-    "verified": 8,
-    "discoveries": 24,
+    "verified": 7,
+    "discoveries": 23,
     "changes": 3
   },
   "changes": [
@@ -14,15 +14,15 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "nova",
-      "entity": "ICMAB Nanopto",
-      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
+      "agent": "atlas",
+      "entity": "KU Leuven Nanoscience",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58449463/diploma_omschrijving",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
       "agent": "nova",
-      "entity": "IMB-CNM Research Groups",
-      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
+      "entity": "ICMAB Nanopto",
+      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -332,7 +332,7 @@
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "082ebd9267c813670711660342531bac01fa621cd6274f013cd004a6ea3ec548"
+      "content_hash": "152dd97bfc4b7f5ce8a6c3a5800545211b414fef8d097b92ae13c25da6e2f1a3"
     },
     {
       "agent": "atlas",
@@ -625,7 +625,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "26e8bf7d5ad0a9371127e50af1e7bbed2199abc55b30b2e889526511ba212398"
+      "content_hash": "5b7fba598cea6e62c3ac771a1b62b11d5a7bc6b4dd7536bc51e68256c6d77d49"
     },
     {
       "agent": "nova",
@@ -648,7 +648,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "10590dba7bf299e58946bad28807f8d0c3787869a36973070e447bf2c691af11"
+      "content_hash": "6c16f83d62d53e22ba6a1450522735a9f7d33fb8677fc239e50a96eee38eafbd"
     },
     {
       "agent": "nova",
@@ -667,31 +667,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "0fa19a9660b5c6cf03763f5ed62ec2e2c5b6fb0185db510ba7eea0a35d102ecd"
-    },
-    {
-      "agent": "nova",
-      "kind": "tfg",
-      "entity": "IMB-CNM Research Groups",
-      "url": "https://www.imb-cnm.csic.es/en/research/projects",
-      "title": "Projects | IMB-CNM",
-      "signals": {
-        "fees_funding": [
-          "de nanodispositivos opto-eléctricos and opto-mecánicos y análisis de la respuesta anti-inflamatoria Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-173911OB-C21 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Sepúlveda Martínez, Borja / Álvarez Sánchez, M",
-          "ción de energía y almacenamiento integrado basado en silicio para dispositivos renovables autónomos Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-169739OB-C32 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Salleras Freixes, Marc / Abad Muñoz, Libertad",
-          "/ Abad Muñoz, Libertad I-QUMA: Plataforma integradora de EuS - circuit QED para Magnónica Cuántica Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-176315NB-C22 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Rius Suñé, Gemma memFRAME: Desarrollo de un Ma"
-        ],
-        "research": [
-          "MB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour In",
-          "orking Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean R",
-          "ganization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean Room Micronanofab"
-        ],
-        "people_contact": [
-          "Projects | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Netw",
-          "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
-        ]
-      },
-      "content_hash": "729979e6f048447ce2eec170dda59f61ff4c33ee1b85e17db7b05a55bac138b6"
+      "content_hash": "a7624b2b4a24599960850c27f37aafc285ad8291dd59d69a2e75009c37ce32bf"
     }
   ],
   "sources": [
@@ -715,7 +691,7 @@
         ],
         "fees_funding": [
           "der au contenu menu mobile The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
-          "national More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
+          "Spain More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
           "me) indicative dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023"
         ],
         "research": [
@@ -729,7 +705,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "33ed08f86da1448a135e69d5c8fbf4ec38cbac1c2aed45b74169b998c5b5386f"
+      "content_hash": "a310d4df5eaa1eb95016d86bf7761f5aef9290a5f32a8f2702c20033c1afd1ac"
     },
     {
       "agent": "atlas",
@@ -764,7 +740,7 @@
           "Engineering Science website Discover all the programmes of the faculty More on our campus in Leuven Contact Questions about the programme? You can ask about which classes you will take, the subjects you will study, the campus where you will be spending your time and much more. Questions"
         ]
       },
-      "content_hash": "ae29d994b5f35af52fb29be4f2f267d9c4f989a1667f87bd3a19af06d4ee9fba"
+      "content_hash": "190f6eefa81d34af8548ad0ec164921b5718bbfaa1740376cd7279ed6b364af5"
     },
     {
       "agent": "atlas",
@@ -896,27 +872,15 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "01f12cbbcee1a412bfbf91c906428d85fb8a2e4eee901c233e6bb1bc2628214b"
+      "content_hash": "a547a15e6c3bf82f3761240aade98fa214f0623b7ed8199636d822d86656c3a2"
     },
     {
       "agent": "nova",
       "kind": "tfg",
       "entity": "IMB-CNM Research Groups",
       "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
-      "title": "Research Groups | IMB-CNM",
-      "status": "verified",
-      "signals": {
-        "research": [
-          "Research Groups | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organizatio",
-          "MB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour In",
-          "orking Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean R"
-        ],
-        "people_contact": [
-          "Research Groups | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Netw",
-          "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
-        ]
-      },
-      "content_hash": "b7bf17df4135a296eae5b6f65cd42f22eb43e0c6fcdb997595757ac4cf268e61"
+      "status": "error",
+      "error": "timed out"
     }
   ]
 }
