@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:48:57.097618+00:00",
+  "generated_at": "2026-12-16T01:17:56.519173+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
@@ -14,15 +14,15 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "atlas",
-      "entity": "KU Leuven Nanoscience",
-      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58449463/diploma_omschrijving",
+      "agent": "nova",
+      "entity": "ICMAB Nanopto",
+      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
       "agent": "nova",
-      "entity": "ICMAB Nanopto",
-      "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
+      "entity": "IMB-CNM Research Groups",
+      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -332,7 +332,7 @@
           "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
         ]
       },
-      "content_hash": "152dd97bfc4b7f5ce8a6c3a5800545211b414fef8d097b92ae13c25da6e2f1a3"
+      "content_hash": "082ebd9267c813670711660342531bac01fa621cd6274f013cd004a6ea3ec548"
     },
     {
       "agent": "atlas",
@@ -625,7 +625,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "0174afe8ed6956360e3b4b3b84c1a5b34f7a0e97443c2c2c8004dd3e538fd4c1"
+      "content_hash": "26e8bf7d5ad0a9371127e50af1e7bbed2199abc55b30b2e889526511ba212398"
     },
     {
       "agent": "nova",
@@ -648,7 +648,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "9a44a7ce72fa584375833a18c943fbb885fc727f89f8308ac3aba48bde882208"
+      "content_hash": "10590dba7bf299e58946bad28807f8d0c3787869a36973070e447bf2c691af11"
     },
     {
       "agent": "nova",
@@ -667,7 +667,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "4db06e65676f5c6d911831a6ff5ece705d1ab00498223f0e9f853af7e04fb062"
+      "content_hash": "0fa19a9660b5c6cf03763f5ed62ec2e2c5b6fb0185db510ba7eea0a35d102ecd"
     },
     {
       "agent": "nova",
@@ -691,7 +691,7 @@
           "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "e7390472f11959b2e86d8894a7b299e4aae678b06b88ea01fdeb1b2b5ed75980"
+      "content_hash": "729979e6f048447ce2eec170dda59f61ff4c33ee1b85e17db7b05a55bac138b6"
     }
   ],
   "sources": [
@@ -729,7 +729,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "725604c222b0853cd643e5cdf6704e7aaf139435556045da6e3c311786a7d121"
+      "content_hash": "33ed08f86da1448a135e69d5c8fbf4ec38cbac1c2aed45b74169b998c5b5386f"
     },
     {
       "agent": "atlas",
@@ -896,7 +896,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "917e7284ca2ca1bf5befe1de746f0bef12c127c7f0bbeb9cba58f1e203e18e9c"
+      "content_hash": "01f12cbbcee1a412bfbf91c906428d85fb8a2e4eee901c233e6bb1bc2628214b"
     },
     {
       "agent": "nova",
@@ -916,7 +916,7 @@
           "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "50defd6653e0621d9f783198b23d4f03add8fc84ee52c73deed9aec254d0f4ab"
+      "content_hash": "b7bf17df4135a296eae5b6f65cd42f22eb43e0c6fcdb997595757ac4cf268e61"
     }
   ]
 }
