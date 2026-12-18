@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T11:44:48.903000+00:00",
+  "generated_at": "2026-12-18T11:25:14.790114+00:00",
   "summary": {
     "targets": 8,
-    "verified": 5,
-    "discoveries": 19,
+    "verified": 8,
+    "discoveries": 24,
     "changes": 2
   },
   "changes": [
@@ -296,6 +296,126 @@
       "content_hash": "387f6913b88419ab6a61a653d21905a0f42953d3fecbb3bf15b12566180a0d4b"
     },
     {
+      "agent": "atlas",
+      "kind": "master",
+      "entity": "UPC Semiconductor Engineering",
+      "url": "https://www.upc.edu/en/masters/access-admission-enrolment/pre-enrolment",
+      "title": "Pre-enrolment - UPC Universitat Politècnica de Catalunya",
+      "signals": {
+        "deadlines": [
+          "n checked. With the admission confirmation students from outside the EU can begin the procedure for applying for the visa that will cover their stay in the country while they are taking the master’s degree. You will be able to continue the process by following the instructions you wil",
+          "academic record, regardless of the date on the record for the university course qualifying them to apply. The average mark for the academic record will be calculated pursuant to the terms of Royal Decree 1892/2008, of 14 November, which amends Royal Decree 1267/1994, of 10 June, regu"
+        ],
+        "admission": [
+          "C Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information",
+          "alendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grant",
+          "More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and po"
+        ],
+        "fees_funding": [
+          "CHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor'",
+          "rtification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and",
+          "S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and postgraduate studies"
+        ],
+        "research": [
+          "enu Tools Skip to content Skip to menu Information for... International students and academic staff Research career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navig",
+          "ter's degree and postgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for compani",
+          "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
+        ],
+        "people_contact": [
+          "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
+          "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
+        ]
+      },
+      "content_hash": "152dd97bfc4b7f5ce8a6c3a5800545211b414fef8d097b92ae13c25da6e2f1a3"
+    },
+    {
+      "agent": "atlas",
+      "kind": "master",
+      "entity": "UPC Semiconductor Engineering",
+      "url": "https://www.upc.edu/en/bachelors/access-and-admission",
+      "title": "Access and admission - UPC Universitat Politècnica de Catalunya",
+      "signals": {
+        "admission": [
+          "Access and admission - UPC Universitat Politècnica de Catalunya UPC. Universitat Politècnica de Catalunya Menu Menu Tools Skip to content Skip to menu Information for... International students and aca",
+          "C Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information",
+          "alendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grant"
+        ],
+        "fees_funding": [
+          "CHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor'",
+          "rtification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and",
+          "S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and postgraduate studies"
+        ],
+        "research": [
+          "enu Tools Skip to content Skip to menu Information for... International students and academic staff Research career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navig",
+          "ter's degree and postgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for compani",
+          "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
+        ],
+        "people_contact": [
+          "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
+          "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
+        ]
+      },
+      "content_hash": "8aedc58df396433eee45460b6d6bda0f84aec11eed69f45cd6077a0772a7e831"
+    },
+    {
+      "agent": "atlas",
+      "kind": "master",
+      "entity": "UPC Semiconductor Engineering",
+      "url": "https://www.upc.edu/en/bachelors/access-and-admission/access-and-admission",
+      "title": "Access and admission - UPC Universitat Politècnica de Catalunya",
+      "signals": {
+        "admission": [
+          "Access and admission - UPC Universitat Politècnica de Catalunya UPC. Universitat Politècnica de Catalunya Menu Menu Tools Skip to content Skip to menu Information for... International students and aca",
+          "C Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information",
+          "alendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grant"
+        ],
+        "fees_funding": [
+          "CHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor'",
+          "rtification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and",
+          "S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and postgraduate studies"
+        ],
+        "research": [
+          "enu Tools Skip to content Skip to menu Information for... International students and academic staff Research career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navig",
+          "ter's degree and postgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for compani",
+          "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
+        ],
+        "people_contact": [
+          "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
+          "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
+        ]
+      },
+      "content_hash": "8aedc58df396433eee45460b6d6bda0f84aec11eed69f45cd6077a0772a7e831"
+    },
+    {
+      "agent": "atlas",
+      "kind": "master",
+      "entity": "UPC Semiconductor Engineering",
+      "url": "https://www.upc.edu/en/masters/access-admission-enrolment",
+      "title": "Access, admission and enrolment - UPC Universitat Politècnica de Catalunya",
+      "signals": {
+        "admission": [
+          "Access, admission and enrolment - UPC Universitat Politècnica de Catalunya UPC. Universitat Politècnica de Catalunya Menu Menu Tools Skip to content Skip to menu Information for... International st",
+          "C Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information",
+          "alendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grant"
+        ],
+        "fees_funding": [
+          "CHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor'",
+          "rtification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and",
+          "S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and postgraduate studies"
+        ],
+        "research": [
+          "enu Tools Skip to content Skip to menu Information for... International students and academic staff Research career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navig",
+          "ter's degree and postgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for compani",
+          "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
+        ],
+        "people_contact": [
+          "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
+          "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
+        ]
+      },
+      "content_hash": "105818a4c5dc53ee006f8a69669e0ec03a02d4fcd1a9e92cdbdba2ca4353a4e1"
+    },
+    {
       "agent": "nova",
       "kind": "tfg",
       "entity": "IREC Solar Energy Materials",
@@ -499,7 +619,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "a4ea0e14176e43d6c2719717534ae277006442ec44b858e8038236b539aebccd"
+      "content_hash": "e0a7527778cca3fd6a4a0b6c8b4c3606818722a0ea8ad589f8a5b020b84aca17"
     },
     {
       "agent": "nova",
@@ -522,7 +642,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "27deb6872b808127bd4492f50a4e594b7707bfa7cb857c57adbca00d64457f40"
+      "content_hash": "901affc96cd446c09904a982f6217cecaa64353c711fd42421f1bbd63249d1a8"
     },
     {
       "agent": "nova",
@@ -541,7 +661,31 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "ee217d14e363739f1b9edb2cee52efd13297a7ada4b3efe107dd87225b6d5572"
+      "content_hash": "53d5598680cbcbfd05f10483447546a6e3314a95b4e80d9587cb7246937f91a6"
+    },
+    {
+      "agent": "nova",
+      "kind": "tfg",
+      "entity": "IMB-CNM Research Groups",
+      "url": "https://www.imb-cnm.csic.es/en/research/projects",
+      "title": "Projects | IMB-CNM",
+      "signals": {
+        "fees_funding": [
+          "de nanodispositivos opto-eléctricos and opto-mecánicos y análisis de la respuesta anti-inflamatoria Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-173911OB-C21 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Sepúlveda Martínez, Borja / Álvarez Sánchez, M",
+          "ción de energía y almacenamiento integrado basado en silicio para dispositivos renovables autónomos Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-169739OB-C32 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Salleras Freixes, Marc / Abad Muñoz, Libertad",
+          "/ Abad Muñoz, Libertad I-QUMA: Plataforma integradora de EuS - circuit QED para Magnónica Cuántica Funding agency MICIU/AEI/10.13039/501100011033 y por FEDER, UE Reference PID2025-176315NB-C22 Period 01/09/2026 - 31/08/2029 P.I. at IMB-CNM Rius Suñé, Gemma memFRAME: Desarrollo de un Ma"
+        ],
+        "research": [
+          "MB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour In",
+          "orking Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean R",
+          "ganization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean Room Micronanofab"
+        ],
+        "people_contact": [
+          "Projects | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Netw",
+          "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
+        ]
+      },
+      "content_hash": "4611aeeb229dd962a116e1face4b3abf21361c12d60baca817ffc9f79a4b3bbc"
     }
   ],
   "sources": [
@@ -579,15 +723,42 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "0703dd1b5307ace97d0c28f4edc3e9fe3b80203a10986556fe7b106f11fd3f15"
+      "content_hash": "d5c6a1961a3a147cddabfa7ab5db48337990e9c5f2926df075ceb99f07dfcfb6"
     },
     {
       "agent": "atlas",
       "kind": "master",
       "entity": "KU Leuven Nanoscience",
-      "url": "https://www.kuleuven.be/programmes/master-nanoscience-nanotechnology-nanoengineering",
-      "status": "error",
-      "error": "[Errno 101] Network is unreachable"
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58449463/diploma_omschrijving",
+      "title": "Master of Nanoscience, Nanotechnology and Nanoengineering (Programme for students started in 2025-2026 or later) (Leuven) | KU Leuven",
+      "status": "verified",
+      "signals": {
+        "deadlines": [
+          "t admission requirements For the most recent – ​​​​​​and only official information – on application deadlines , check the application window for this programme. Apply as non-Flemish degree holder Flemish degree holder Students who obtained a prior degree at an institution of the Flemish",
+          "e events held by KU Leuven, our study programmes, admission requirements, tuition fees, application deadlines, research and more. Keep me informed × Webinar Days Discover this programme and other programmes during the Webinar Days, from 28 January to 12 February . More info PDF/print Dis",
+          "ts For the most recent – ​​​​​​and only official information – on application deadlines , check the application window for this programme. Apply as non-Flemish degree holder Flemish degree holder Students who obtained a prior degree at an institution of the Flemish Community may be eligible for di"
+        ],
+        "admission": [
+          "nce Apply now Discover the programme keyboard_arrow_down Discover the programme Programme structure Admission requirements Further studies More Objectives Non-binding personal development goals Quality of education Master of Nanoscience, Nanotechnology and Nanoengineering Discover the Mas",
+          "world You have a clear sense of the societal relevance of technology Check the official and current admission requirements Student-exchange opportunities & Internships At the Faculty of Engineering Science, students are given the opportunity to complete one or two semesters abroad within",
+          "rogramme. These courses are intended to complete the student's background, but note that for direct admission to the programme, not more than 16 credits should be needed. Note also that a basic training in bachelor-level chemistry and programming is a pre-requisite to the programme. Core"
+        ],
+        "fees_funding": [
+          "ts for study level and academic content. Check the official and current admission requirements ​​​​ Tuition fees, study costs & scholarships Tuition fees The fees for any individual student are contingent upon their academic programme and the nationality of the student. For the most rec",
+          "Check the official and current admission requirements ​​​​ Tuition fees, study costs & scholarships Tuition fees The fees for any individual student are contingent upon their academic programme and the nationality of the student. For the most recent – and only official – information on",
+          "gramme and the nationality of the student. For the most recent – and only official – information on tuition fees, check the tuition fee calculator . Study costs The study costs consist of the yearly tuition fee on the one hand and degree-specific costs on the other hand. Besides study c"
+        ],
+        "research": [
+          "ptions are available? The Master of Nanoscience, Nanotechnology and Nanoengineering (120 ECTS) is a research-based master’s programme in which you can put a focus on one of the following fields: Nanomaterials and Nanochemistry Nanophysics and Nanoelectronics Engineering Nanobiotechnology",
+          "s in this young and rapidly evolving field. Teaching staff are closely affiliated with cutting-edge research centres such as imec and the Leuven NanoCentre , recognised worldwide as leaders in nanoscience and nanotechnology. The programme combines a strong research orientation with pract",
+          "recognised worldwide as leaders in nanoscience and nanotechnology. The programme combines a strong research orientation with practical, application-focused training, leveraging the research centres’ links with industrial partners. In your master’s thesis, you will have the opportunity t"
+        ],
+        "people_contact": [
+          ". You are excited about fundamental sciences and technological problems and about multidisciplinary teamwork You have a broad scientific interest and are excited about the nano world You have a clear sense of the societal relevance of technology Check the official and current admissi",
+          "Engineering Science website Discover all the programmes of the faculty More on our campus in Leuven Contact Questions about the programme? You can ask about which classes you will take, the subjects you will study, the campus where you will be spending your time and much more. Questions"
+        ]
+      },
+      "content_hash": "190f6eefa81d34af8548ad0ec164921b5718bbfaa1740376cd7279ed6b364af5"
     },
     {
       "agent": "atlas",
@@ -630,8 +801,34 @@
       "kind": "master",
       "entity": "UPC Semiconductor Engineering",
       "url": "https://www.upc.edu/en/masters/semiconductor-engineering-and-microelectronic-design",
-      "status": "error",
-      "error": "[Errno 101] Network is unreachable"
+      "title": "Master's degree in Semiconductor Engineering and Microelectronic Design - UPC Universitat Politècnica de Catalunya",
+      "status": "verified",
+      "signals": {
+        "deadlines": [
+          "ing in the design and manufacture of integrated, digital and analogue circuits, with an emphasis on applying them in memory systems, communication systems, control systems, computing systems, sensors and emerging devices, such as 2D and quantum devices. The aim is thus to cover the cu"
+        ],
+        "admission": [
+          "C Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information",
+          "alendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grant",
+          "More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and po"
+        ],
+        "fees_funding": [
+          "CHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Access and admission More information New bachelor'",
+          "rtification Mobility and work placement Access and admission More information New bachelor's degree fees More information MASTER'S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and",
+          "S Master's degrees 2026-2027 Why take a master's degree at the UPC? Access, admission and enrolment Fees, grants and payment options Academic calendar and academic regulations Languages and certification Mobility and work placement Lifelong learning master's and postgraduate studies"
+        ],
+        "research": [
+          "enu Tools Skip to content Skip to menu Information for... International students and academic staff Research career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navig",
+          "ter's degree and postgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for compani",
+          "tgraduate University microcedentials Short and specialised courses RDI RDI news Research at the UPC Research support and promotion Transfer, entrepreneurship and innovation at the UPC Transfer, entrepreneurship and innovation support and promotion Services for companies Scientific and Te"
+        ],
+        "people_contact": [
+          "competencies at the UPC are entrepreneurship and innovation, sustainability and social engagement, teamwork, effective use of information resources, knowledge of a foreign language (preferably English) and the gender perspective. Quality accreditation Check the degree’s main quality",
+          "rch career (Talent Hub) Companies Media - Press Room UPC students UPC staff Electronic Headquarters Contact Language: English Català Español English Search... Search in UPC Main navigation BACHELOR'S Bachelor's degrees 2026-2027 Sequential academic programmes Access and admission Enrolm",
+          "anding UPCshop, merchandising Press room © UPC Universitat Politècnica de Catalunya - BarcelonaTech Contact Site map Accessibility Disclaimer Privacy settings"
+        ]
+      },
+      "content_hash": "729b8e45c327879ca9eaaa919441d3e5bcad89a2a28993da62debb710b2a508c"
     },
     {
       "agent": "nova",
@@ -693,15 +890,27 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "fc94b01aad19d4ed7026421b62f9c70a26b8aa076074afd6e406ebe5ee7592e0"
+      "content_hash": "dd1c2906390d64fe56ced6a8062be7b41d3a4dc069ffb98f9cc04f0c09886e4f"
     },
     {
       "agent": "nova",
       "kind": "tfg",
       "entity": "IMB-CNM Research Groups",
       "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
-      "status": "error",
-      "error": "timed out"
+      "title": "Research Groups | IMB-CNM",
+      "status": "verified",
+      "signals": {
+        "research": [
+          "Research Groups | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organizatio",
+          "MB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour In",
+          "orking Groups Organization Staff List Transparency Portal Research Networking Projects Publications Research Career Research Groups Thematic axes Alignment with EU Chips Act María de Maeztu Unit of Excellence Clean Room Clean Room Virtual Tour Integrated Micro and Nanofabrication Clean R"
+        ],
+        "people_contact": [
+          "Research Groups | IMB-CNM Skip to main content Contact Talent Search Select your language en es ca About the center The IMB-CNM Director's message Committees and Working Groups Organization Staff List Transparency Portal Research Netw",
+          "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
+        ]
+      },
+      "content_hash": "5ffa6baf8a0f5c4851bdb248d689ed2dd6ba53b63a326aa80fc03aa4bac5266c"
     }
   ]
 }
