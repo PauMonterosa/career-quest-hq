@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T12:46:19.401510+00:00",
+  "generated_at": "2026-12-23T12:24:15.509806+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 4
+    "changes": 5
   },
   "changes": [
     {
@@ -14,9 +14,15 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "atlas",
-      "entity": "Politecnico di Milano Materials",
-      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
+      "agent": "nova",
+      "entity": "IREC Solar Energy Materials",
+      "url": "https://www.irec.cat/research-transfer/solar-energy-materials-systems",
+      "message": "La página oficial cambió desde la última revisión."
+    },
+    {
+      "agent": "nova",
+      "entity": "IREC Energy Storage",
+      "url": "https://www.irec.cat/research-transfer/energy-storage-harvesting-catalysis",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
@@ -450,7 +456,7 @@
           "ndates and supporting data management plans across all departments. sgilabert@irec.cat See all IREC people Trustees Supported by Member of Center Awarded by Contact us Barcelona Sant Adrià +34 933 562 615 Carrer Jardins de les Dones de Negre, 1, 2a planta | 08930 Sant Adrià de Besòs (B"
         ]
       },
-      "content_hash": "66cdb7892672f32c3519df2e914934424c96105408d46db1581f3927c4a05a44"
+      "content_hash": "f3364102f10dfb1b4d3ba493f5faeef348b3e3fff8edc27ed5389765dcbbfd5b"
     },
     {
       "agent": "nova",
@@ -470,7 +476,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "f5e31a212312f76c8974cd73cf58daa506f6605b5702bd98db7966b88b79a47d"
+      "content_hash": "25c40372b53c7f43be3df1798b36d893e27c09ab5e10ca48e8e600652b0ba87f"
     },
     {
       "agent": "nova",
@@ -498,7 +504,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "62a41f27694052889d88c54869499a2902ab6e30d6a8190cf0937606cfa25c97"
+      "content_hash": "95380e976a1d6c1c08d351760ad2cd3069dffe90e9c9239203367c3cb4f83b08"
     },
     {
       "agent": "nova",
@@ -518,7 +524,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "d8b2980a5e1dc5486614a05535db601bc2adc12cc5e171c1091e7ddae5220e58"
+      "content_hash": "b1ec04b37d958162add191622b4beda3a3ae4fcf3e80e82420463db176336ab5"
     },
     {
       "agent": "nova",
@@ -543,7 +549,7 @@
           "ndates and supporting data management plans across all departments. sgilabert@irec.cat See all IREC people Trustees Supported by Member of Center Awarded by Contact us Barcelona Sant Adrià +34 933 562 615 Carrer Jardins de les Dones de Negre, 1, 2a planta | 08930 Sant Adrià de Besòs (B"
         ]
       },
-      "content_hash": "66cdb7892672f32c3519df2e914934424c96105408d46db1581f3927c4a05a44"
+      "content_hash": "f3364102f10dfb1b4d3ba493f5faeef348b3e3fff8edc27ed5389765dcbbfd5b"
     },
     {
       "agent": "nova",
@@ -563,7 +569,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "f5e31a212312f76c8974cd73cf58daa506f6605b5702bd98db7966b88b79a47d"
+      "content_hash": "25c40372b53c7f43be3df1798b36d893e27c09ab5e10ca48e8e600652b0ba87f"
     },
     {
       "agent": "nova",
@@ -591,7 +597,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "62a41f27694052889d88c54869499a2902ab6e30d6a8190cf0937606cfa25c97"
+      "content_hash": "95380e976a1d6c1c08d351760ad2cd3069dffe90e9c9239203367c3cb4f83b08"
     },
     {
       "agent": "nova",
@@ -611,7 +617,7 @@
           "silient buildings & communities Corporate development & technology transfer Knowledge tech transfer team Portfolio Lab to market Strategic actions Platforms & associations Projects Publications Facilities People News & outreach News Events Outreach Mad for science Gara-Fecyt Search f"
         ]
       },
-      "content_hash": "d8b2980a5e1dc5486614a05535db601bc2adc12cc5e171c1091e7ddae5220e58"
+      "content_hash": "b1ec04b37d958162add191622b4beda3a3ae4fcf3e80e82420463db176336ab5"
     },
     {
       "agent": "nova",
@@ -631,7 +637,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "7f612532693d8b7a8ed22719eda4f14fc1b406dd5bf01b6415c658c1ac95fd50"
+      "content_hash": "63f8871c82b1166b3691f88479c5ba7dd8587b89ddaa243dcd65a18bd81c392b"
     },
     {
       "agent": "nova",
@@ -654,7 +660,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "5b1625d933107f59d74cdaef27630269ac397306c4cd7eb0572a336f3fafdff4"
+      "content_hash": "48a378afc67ebb6122c469d0f9057254c5c83e6360be4a0b6a54cf8741c97783"
     },
     {
       "agent": "nova",
@@ -673,7 +679,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "c963be5dfa5d4f071ce6c17e0f0320f6e77b11182602479747824f50e57acf7b"
+      "content_hash": "90b91165a3456c87de5b548ac453c97c317fef73fddc4297a286c2c2f9d0e1f0"
     },
     {
       "agent": "nova",
@@ -697,7 +703,7 @@
           "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "49854266c4df11b674ef0bd9f60c28575babad0e31725d0f24a63c9df5af2499"
+      "content_hash": "89b6f13cc784b1ad48ff9bf14bb3edb2d3d43f58c2df0fc89e3f2aaa5a1950cb"
     }
   ],
   "sources": [
@@ -721,7 +727,7 @@
         ],
         "fees_funding": [
           "der au contenu menu mobile The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
-          "Spain More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
+          "national More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
           "me) indicative dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023"
         ],
         "research": [
@@ -735,7 +741,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "818a871e61a8f2fb37fda6abe1596cee6a9b19b08987fb353a96047c58038e71"
+      "content_hash": "6aaa989674e9627395f759c39a5fe0887c5f28d9563d8b7e19a6a40467835fbf"
     },
     {
       "agent": "atlas",
@@ -861,7 +867,7 @@
           "rch contexts (including self-driving laboratory concepts) and industrial and societal applications. People A skilled team dedicated to advancing the energy transition. More info Projects Competitive and industrial projects from lab to real-world scale. More info Publications Peer-revie"
         ]
       },
-      "content_hash": "086206e3a3b98d6ae644ae16689bbf39a30aac26ca962bb3b98a5885bdf1a8da"
+      "content_hash": "50448079ab760a35890dab320f99f02567cfd188d634bc1a76b91db06d0be57b"
     },
     {
       "agent": "nova",
@@ -882,7 +888,7 @@
           "laboratory advances into viable production processes for renewable and synthetic fuel applications. People A skilled team dedicated to advancing the energy transition. More info Projects Competitive and industrial projects from lab to real-world scale. More info Publications Peer-revie"
         ]
       },
-      "content_hash": "5da6b437cda89a01e2c737227ebf061b0e1ec64279641176b25fe26e74f040d1"
+      "content_hash": "b18c7e158af6e04ed3cb268f66be78f73dec5101f96e27e9b7d612faf40ee004"
     },
     {
       "agent": "nova",
@@ -902,7 +908,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "5f7fdaf4838a3c281a55a2f4027f63787d402e0cd95bf3f30eefa90727d9b588"
+      "content_hash": "fda75bd37d684445e10231f01843d9ee20b82405ddc62a74943ac3c409111ed2"
     },
     {
       "agent": "nova",
@@ -922,7 +928,7 @@
           "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "5953be00f7b3927bab7b2e0090dbc7ab95ae03fa550ad1254836189a65006c6c"
+      "content_hash": "cdaeefcddffed08be32d1bf013a2ed828bfada78ccb7650d92b984dc57989a47"
     }
   ]
 }
