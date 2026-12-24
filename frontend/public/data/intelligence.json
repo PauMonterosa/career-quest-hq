@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T12:24:15.509806+00:00",
+  "generated_at": "2026-12-24T12:33:26.294569+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 5
+    "changes": 4
   },
   "changes": [
     {
@@ -14,15 +14,9 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "nova",
-      "entity": "IREC Solar Energy Materials",
-      "url": "https://www.irec.cat/research-transfer/solar-energy-materials-systems",
-      "message": "La página oficial cambió desde la última revisión."
-    },
-    {
-      "agent": "nova",
-      "entity": "IREC Energy Storage",
-      "url": "https://www.irec.cat/research-transfer/energy-storage-harvesting-catalysis",
+      "agent": "atlas",
+      "entity": "Politecnico di Milano Materials",
+      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
@@ -206,7 +200,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "dedc497f061298bc62ab5e94e5b4891a5d92a39f8546219ffcddbcd724de2d96"
+      "content_hash": "ad39743365d8b25ab3c0fabe1dfafe26e00bc17b4d7d7ae345a96bf30ece658a"
     },
     {
       "agent": "atlas",
@@ -241,7 +235,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "ec9380c4cbe8e01878ea65f8d41dd4c0d49d90d93b112431d2be4434a0ce1bc8"
+      "content_hash": "67e65c856efbb0132fb4d3e08fa6e8b9fe009fe83846d18b63bda45b65f12d0a"
     },
     {
       "agent": "atlas",
@@ -276,7 +270,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "5c70cc5e4aa5d360c8c7d082fdd888e029fd622ed1feba285d918476f5293388"
+      "content_hash": "74adf49c07e44679d11c357b969ab59e9f345889ee07817f5a05569aff4c5b07"
     },
     {
       "agent": "atlas",
@@ -311,7 +305,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "b8e5d99194ced0aaac63df61b20f92a45cdadd88bce7ade41a9f812e35645d1b"
+      "content_hash": "71e118274a212fddf7fe375b18b46b3be25dca6136a2ef0da25f4acdbcc00fc7"
     },
     {
       "agent": "atlas",
@@ -637,7 +631,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "63f8871c82b1166b3691f88479c5ba7dd8587b89ddaa243dcd65a18bd81c392b"
+      "content_hash": "3dff2094c2d07e5cd971231127799b9118124eccfead4a051da44a1faeceabd6"
     },
     {
       "agent": "nova",
@@ -660,7 +654,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "48a378afc67ebb6122c469d0f9057254c5c83e6360be4a0b6a54cf8741c97783"
+      "content_hash": "185713f71ab98ee3f054f4a3882609f89361149d60980f768f560263dc1f7f93"
     },
     {
       "agent": "nova",
@@ -679,7 +673,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "90b91165a3456c87de5b548ac453c97c317fef73fddc4297a286c2c2f9d0e1f0"
+      "content_hash": "fe6df189fd359d56e2fe96baf503790c0c6ce2b270f0c878e7a89d157ad74920"
     },
     {
       "agent": "nova",
@@ -703,7 +697,7 @@
           "» About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "89b6f13cc784b1ad48ff9bf14bb3edb2d3d43f58c2df0fc89e3f2aaa5a1950cb"
+      "content_hash": "b52b0d5e098deffca37b0b3984cbec2dad2f61ef1c9edf5892a3c799e00ba740"
     }
   ],
   "sources": [
@@ -727,7 +721,7 @@
         ],
         "fees_funding": [
           "der au contenu menu mobile The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
-          "national More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
+          "Spain More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
           "me) indicative dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023"
         ],
         "research": [
@@ -741,7 +735,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "6aaa989674e9627395f759c39a5fe0887c5f28d9563d8b7e19a6a40467835fbf"
+      "content_hash": "c1b78fa8876a275e9a7f4891f565b3d3013537ec2a528da7e0ccac445044aa6c"
     },
     {
       "agent": "atlas",
@@ -812,7 +806,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "4910704a1c5239837b03bd4affaa81a4e11c2984b0885f12ba2aad794e311a11"
+      "content_hash": "39a212808654482d0c9c17741cd922ec5ab4cdf74ba61e0b70c62f7e5bbc3507"
     },
     {
       "agent": "atlas",
@@ -908,7 +902,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "fda75bd37d684445e10231f01843d9ee20b82405ddc62a74943ac3c409111ed2"
+      "content_hash": "dd351f59e01aa3676e50e6dbf59b1ac5583d8bfe44c8df8de22ae6f87c929fb7"
     },
     {
       "agent": "nova",
@@ -928,7 +922,7 @@
           "B. About the center Research Clean Room Laboratories Technology Transfer News & Outreach Highlights Contact Talent Search Contracting profile Legal Advice © Copyright 2026. IMB-CNM"
         ]
       },
-      "content_hash": "cdaeefcddffed08be32d1bf013a2ed828bfada78ccb7650d92b984dc57989a47"
+      "content_hash": "ee3c99ba749162bc75aefb1239a70c89b62b4c52e03babe98949645cea2a1d3b"
     }
   ]
 }
