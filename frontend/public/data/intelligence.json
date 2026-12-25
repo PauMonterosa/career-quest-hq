@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T12:33:26.294569+00:00",
+  "generated_at": "2026-12-25T12:19:04.491669+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 4
+    "changes": 2
   },
   "changes": [
     {
@@ -14,21 +14,9 @@
       "message": "La página oficial cambió desde la última revisión."
     },
     {
-      "agent": "atlas",
-      "entity": "Politecnico di Milano Materials",
-      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
-      "message": "La página oficial cambió desde la última revisión."
-    },
-    {
       "agent": "nova",
       "entity": "ICMAB Nanopto",
       "url": "https://nanopto.icmab.es/index.php/research/organic-solar-cells",
-      "message": "La página oficial cambió desde la última revisión."
-    },
-    {
-      "agent": "nova",
-      "entity": "IMB-CNM Research Groups",
-      "url": "https://www.imb-cnm.csic.es/en/research/research-groups",
       "message": "La página oficial cambió desde la última revisión."
     }
   ],
@@ -631,7 +619,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "3dff2094c2d07e5cd971231127799b9118124eccfead4a051da44a1faeceabd6"
+      "content_hash": "283e4f5555dee74debb26011f142b9057bed1408d5ad02802c8692a13701cbd3"
     },
     {
       "agent": "nova",
@@ -654,7 +642,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "185713f71ab98ee3f054f4a3882609f89361149d60980f768f560263dc1f7f93"
+      "content_hash": "65f9ec555c840f60e0f7b5490a938ad9a20ee8a0cf3d87826b546ed1cd911a92"
     },
     {
       "agent": "nova",
@@ -673,7 +661,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "fe6df189fd359d56e2fe96baf503790c0c6ce2b270f0c878e7a89d157ad74920"
+      "content_hash": "ec3ab2270bd9eff622bcfbeaa4fc25aaa650aefd83fb59cb26122c8282fe1eb4"
     },
     {
       "agent": "nova",
@@ -735,7 +723,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "c1b78fa8876a275e9a7f4891f565b3d3013537ec2a528da7e0ccac445044aa6c"
+      "content_hash": "3c96e7198a77f06f8a477fd0082ca228ded06d9cf889b4af608f63cff8f34b36"
     },
     {
       "agent": "atlas",
@@ -902,7 +890,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "dd351f59e01aa3676e50e6dbf59b1ac5583d8bfe44c8df8de22ae6f87c929fb7"
+      "content_hash": "dd7d3cd55991f9da8b869323e1c0e25a1a11456ae98bc7ec7f3a9ac2092dc653"
     },
     {
       "agent": "nova",
