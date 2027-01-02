@@ -1,16 +1,22 @@
 {
-  "generated_at": "2027-01-01T13:44:31.831806+00:00",
+  "generated_at": "2027-01-02T12:20:09.554237+00:00",
   "summary": {
     "targets": 8,
     "verified": 8,
     "discoveries": 24,
-    "changes": 2
+    "changes": 3
   },
   "changes": [
     {
       "agent": "atlas",
       "entity": "i-MESC",
       "url": "https://i-mesc.eu/",
+      "message": "La página oficial cambió desde la última revisión."
+    },
+    {
+      "agent": "atlas",
+      "entity": "Politecnico di Milano Materials",
+      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
       "message": "La página oficial cambió desde la última revisión."
     },
     {
@@ -52,7 +58,7 @@
           "dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "414f1c3de92255034154ab6514a764c6ce443a14260f8df755a11c200a297a50"
+      "content_hash": "97d50c6c767244c81e5ded9a5b81253d9c10268fc8d71f923cb8d4ee45943faf"
     },
     {
       "agent": "atlas",
@@ -87,7 +93,7 @@
           "dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "bfe8bb7aeae8da372ae62ba4a6b42c68f0a22256bb712059ec7b9263d7dd1a50"
+      "content_hash": "aafcdf44d30a86828459ac368dfe2f8f9a0dee880ba163bb0433b43437b59e8c"
     },
     {
       "agent": "atlas",
@@ -120,7 +126,7 @@
           "dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "3bad5434517f902d8978894aaf5d05b5e0aa1fa805b17072e6f2de62ef05dcf1"
+      "content_hash": "2f8f4b1b619e5a2b44f29bbdc4d3c063cbeb8c9cb95ef7ed63e3e92119b0137b"
     },
     {
       "agent": "atlas",
@@ -153,7 +159,7 @@
           "dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "316c0930ff4ac553a476214c7e1a0f62f506ae2bb17eefa608000bd30b3cdf91"
+      "content_hash": "6e273b55b00bd807b8108005b86b44a2b0b0ae9303fdf2587a3e59656a8b77da"
     },
     {
       "agent": "atlas",
@@ -188,7 +194,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "ad39743365d8b25ab3c0fabe1dfafe26e00bc17b4d7d7ae345a96bf30ece658a"
+      "content_hash": "983598e3c14ab5c74507ae72b9b59a6fa5ea8d44db0c6cadd1fad2dc14385b48"
     },
     {
       "agent": "atlas",
@@ -223,7 +229,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "67e65c856efbb0132fb4d3e08fa6e8b9fe009fe83846d18b63bda45b65f12d0a"
+      "content_hash": "606c9bdd393ee5db017a53563c0a77c80c2cd06b2ec89b3752e08383ae049a72"
     },
     {
       "agent": "atlas",
@@ -258,7 +264,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "74adf49c07e44679d11c357b969ab59e9f345889ee07817f5a05569aff4c5b07"
+      "content_hash": "4a1a0477641a2118ff0c46821eeb8af106a3def39d4ededdddd096951759849d"
     },
     {
       "agent": "atlas",
@@ -293,7 +299,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "71e118274a212fddf7fe375b18b46b3be25dca6136a2ef0da25f4acdbcc00fc7"
+      "content_hash": "e98a540984629c81f1b8d84e3a3c044889cc739c6f0cb1a70cb13ccced21ffe4"
     },
     {
       "agent": "atlas",
@@ -619,7 +625,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press People All Researchers Post-Docs PhD Students Technicians and project managers Afroditi Koutsogianni PhD Students Agustín Mihi Researchers Ale"
         ]
       },
-      "content_hash": "53d5dfdbf9299a89408fdaa8275008c16323c679e4e4d934c2cd634b967e9a51"
+      "content_hash": "fae6888028afd2ed4e0d398cd1cf4f15ca53300b747bfe9ee13e8da7a663de80"
     },
     {
       "agent": "nova",
@@ -642,7 +648,7 @@
           "ncluding thermal, mechanical and biological aspects. Not only allows this to solve urgent problems (contact resistance), it also enables completely new (switchable, reconfigurable) devices. The topic is inspired by a combination of scientific curiosity and a strong feeling of practical"
         ]
       },
-      "content_hash": "33877d5394737583f8480a2659fa4516f55ecd58458a709f1e8846d7ffbf55ca"
+      "content_hash": "2539ecd671a05439fb9a70b789bd11e5c5b5420a3e4f551ce32e0209897581e4"
     },
     {
       "agent": "nova",
@@ -661,7 +667,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Publications Cargando publicaciones Nanopto..."
         ]
       },
-      "content_hash": "f9ae8e45059550c5e477072b90e5c9b70c81753735a4e8e9406f63f68755548e"
+      "content_hash": "0a2ed4f59fa77e3a4c82f3890b48fe0e6ca3a4f04fbf77aa30e4b0c47cc24110"
     },
     {
       "agent": "nova",
@@ -709,7 +715,7 @@
         ],
         "fees_funding": [
           "der au contenu menu mobile The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
-          "Spain More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
+          "national More Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023",
           "me) indicative dates Apply The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023"
         ],
         "research": [
@@ -723,7 +729,7 @@
           "Our Partners The course Overview Consortium & Universities Curriculum Mobility scheme Fees The Team Professors Administrative Associated partners (research centers and industry) Students Class #21 2025-2027 (32 students) Class #20 2024-2026 (31 students) Class #19 2023-2025 (17 students)"
         ]
       },
-      "content_hash": "b8ea00a064dcd42b129c1cc11d8f1151376ba0d3a793d4f1f5e89750a0c3f8b0"
+      "content_hash": "ca0e342de2ae0ce206448c6b58d71da6fa3e8a36c4634ba60fc692fd22a8c7e8"
     },
     {
       "agent": "atlas",
@@ -794,7 +800,7 @@
           "national dimension Learning development Welfare Sustainability and inclusion Hospitality and living Professors Tenure-track researchers Visiting professors Call for expression of interest Other resources Integrity and beyond Intranet di Ateneo Normativa di Ateneo Staff Sustainability and"
         ]
       },
-      "content_hash": "39a212808654482d0c9c17741cd922ec5ab4cdf74ba61e0b70c62f7e5bbc3507"
+      "content_hash": "1a67377acf539dd055aa353c61ec8ad5f769caacac3655cfba0a3e6628152350"
     },
     {
       "agent": "atlas",
@@ -890,7 +896,7 @@
           "anagement Organic Solar Cells Optoelectronics of group-IV semiconductor nanostructures Publications People Equipment Projects News In the Press Organic Solar Cells We aim at producing strong contributions towards the development of cost-efective, low energy pay back time photovoltaics"
         ]
       },
-      "content_hash": "35776ac85da75375e34e6e73df1e121613be269a24c11ceef2956824dacb4f66"
+      "content_hash": "224e957345027dc05d0e0f43bd8a5ba9eb7f111a99e2045457d6316d7385c7c1"
     },
     {
       "agent": "nova",
